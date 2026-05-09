@@ -1,0 +1,486 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		672282A023834F5600D92280 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6722829F23834F5600D92280 /* AppDelegate.swift */; };
+		672282A223834F5600D92280 /* MealViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672282A123834F5600D92280 /* MealViewController.swift */; };
+		672282A523834F5600D92280 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 672282A323834F5600D92280 /* Main.storyboard */; };
+		672282A723834F5800D92280 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 672282A623834F5800D92280 /* Assets.xcassets */; };
+		672282AA23834F5800D92280 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 672282A823834F5800D92280 /* LaunchScreen.storyboard */; };
+		672282B523834F5800D92280 /* FoodTraker_Melissa_e_NandaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672282B423834F5800D92280 /* FoodTraker_Melissa_e_NandaTests.swift */; };
+		675BF372238F2F4A009C7ADB /* MealTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675BF371238F2F4A009C7ADB /* MealTableViewCell.swift */; };
+		675BF374238F3C29009C7ADB /* MealTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675BF373238F3C29009C7ADB /* MealTableViewController.swift */; };
+		675E750F238DEB7000B81F6C /* Meal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675E750E238DEB7000B81F6C /* Meal.swift */; };
+		677B1B7023889BC700B6831C /* RatingControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 677B1B6F23889BC700B6831C /* RatingControl.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		672282B123834F5800D92280 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6722829423834F5600D92280 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6722829B23834F5600D92280;
+			remoteInfo = "FoodTraker_Melissa e Nanda";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6722829C23834F5600D92280 /* FoodTraker_Melissa e Nanda.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "FoodTraker_Melissa e Nanda.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		6722829F23834F5600D92280 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		672282A123834F5600D92280 /* MealViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealViewController.swift; sourceTree = "<group>"; };
+		672282A423834F5600D92280 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		672282A623834F5800D92280 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		672282A923834F5800D92280 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		672282AB23834F5800D92280 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		672282B023834F5800D92280 /* FoodTraker_Melissa e NandaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "FoodTraker_Melissa e NandaTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		672282B423834F5800D92280 /* FoodTraker_Melissa_e_NandaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodTraker_Melissa_e_NandaTests.swift; sourceTree = "<group>"; };
+		672282B623834F5800D92280 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		675BF371238F2F4A009C7ADB /* MealTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealTableViewCell.swift; sourceTree = "<group>"; };
+		675BF373238F3C29009C7ADB /* MealTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealTableViewController.swift; sourceTree = "<group>"; };
+		675E750E238DEB7000B81F6C /* Meal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meal.swift; sourceTree = "<group>"; };
+		677B1B6F23889BC700B6831C /* RatingControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingControl.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6722829923834F5600D92280 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		672282AD23834F5800D92280 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6722829323834F5600D92280 = {
+			isa = PBXGroup;
+			children = (
+				6722829E23834F5600D92280 /* FoodTraker_Melissa e Nanda */,
+				672282B323834F5800D92280 /* FoodTraker_Melissa e NandaTests */,
+				6722829D23834F5600D92280 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6722829D23834F5600D92280 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6722829C23834F5600D92280 /* FoodTraker_Melissa e Nanda.app */,
+				672282B023834F5800D92280 /* FoodTraker_Melissa e NandaTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6722829E23834F5600D92280 /* FoodTraker_Melissa e Nanda */ = {
+			isa = PBXGroup;
+			children = (
+				672282AB23834F5800D92280 /* Info.plist */,
+				6722829F23834F5600D92280 /* AppDelegate.swift */,
+				677B1B6F23889BC700B6831C /* RatingControl.swift */,
+				675E750E238DEB7000B81F6C /* Meal.swift */,
+				675BF371238F2F4A009C7ADB /* MealTableViewCell.swift */,
+				675BF373238F3C29009C7ADB /* MealTableViewController.swift */,
+				672282A123834F5600D92280 /* MealViewController.swift */,
+				672282A623834F5800D92280 /* Assets.xcassets */,
+				672282A323834F5600D92280 /* Main.storyboard */,
+				672282A823834F5800D92280 /* LaunchScreen.storyboard */,
+			);
+			path = "FoodTraker_Melissa e Nanda";
+			sourceTree = "<group>";
+		};
+		672282B323834F5800D92280 /* FoodTraker_Melissa e NandaTests */ = {
+			isa = PBXGroup;
+			children = (
+				672282B423834F5800D92280 /* FoodTraker_Melissa_e_NandaTests.swift */,
+				672282B623834F5800D92280 /* Info.plist */,
+			);
+			path = "FoodTraker_Melissa e NandaTests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6722829B23834F5600D92280 /* FoodTraker_Melissa e Nanda */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 672282B923834F5800D92280 /* Build configuration list for PBXNativeTarget "FoodTraker_Melissa e Nanda" */;
+			buildPhases = (
+				6722829823834F5600D92280 /* Sources */,
+				6722829923834F5600D92280 /* Frameworks */,
+				6722829A23834F5600D92280 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "FoodTraker_Melissa e Nanda";
+			productName = "FoodTraker_Melissa e Nanda";
+			productReference = 6722829C23834F5600D92280 /* FoodTraker_Melissa e Nanda.app */;
+			productType = "com.apple.product-type.application";
+		};
+		672282AF23834F5800D92280 /* FoodTraker_Melissa e NandaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 672282BC23834F5800D92280 /* Build configuration list for PBXNativeTarget "FoodTraker_Melissa e NandaTests" */;
+			buildPhases = (
+				672282AC23834F5800D92280 /* Sources */,
+				672282AD23834F5800D92280 /* Frameworks */,
+				672282AE23834F5800D92280 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				672282B223834F5800D92280 /* PBXTargetDependency */,
+			);
+			name = "FoodTraker_Melissa e NandaTests";
+			productName = "FoodTraker_Melissa e NandaTests";
+			productReference = 672282B023834F5800D92280 /* FoodTraker_Melissa e NandaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6722829423834F5600D92280 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1010;
+				LastUpgradeCheck = 1010;
+				ORGANIZATIONNAME = Station_03;
+				TargetAttributes = {
+					6722829B23834F5600D92280 = {
+						CreatedOnToolsVersion = 10.1;
+					};
+					672282AF23834F5800D92280 = {
+						CreatedOnToolsVersion = 10.1;
+						TestTargetID = 6722829B23834F5600D92280;
+					};
+				};
+			};
+			buildConfigurationList = 6722829723834F5600D92280 /* Build configuration list for PBXProject "FoodTraker_Melissa e Nanda" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6722829323834F5600D92280;
+			productRefGroup = 6722829D23834F5600D92280 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6722829B23834F5600D92280 /* FoodTraker_Melissa e Nanda */,
+				672282AF23834F5800D92280 /* FoodTraker_Melissa e NandaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6722829A23834F5600D92280 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				672282AA23834F5800D92280 /* LaunchScreen.storyboard in Resources */,
+				672282A723834F5800D92280 /* Assets.xcassets in Resources */,
+				672282A523834F5600D92280 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		672282AE23834F5800D92280 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6722829823834F5600D92280 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				675E750F238DEB7000B81F6C /* Meal.swift in Sources */,
+				672282A223834F5600D92280 /* MealViewController.swift in Sources */,
+				677B1B7023889BC700B6831C /* RatingControl.swift in Sources */,
+				672282A023834F5600D92280 /* AppDelegate.swift in Sources */,
+				675BF374238F3C29009C7ADB /* MealTableViewController.swift in Sources */,
+				675BF372238F2F4A009C7ADB /* MealTableViewCell.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		672282AC23834F5800D92280 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				672282B523834F5800D92280 /* FoodTraker_Melissa_e_NandaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		672282B223834F5800D92280 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6722829B23834F5600D92280 /* FoodTraker_Melissa e Nanda */;
+			targetProxy = 672282B123834F5800D92280 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		672282A323834F5600D92280 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				672282A423834F5600D92280 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		672282A823834F5800D92280 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				672282A923834F5800D92280 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		672282B723834F5800D92280 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		672282B823834F5800D92280 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		672282BA23834F5800D92280 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H348LS5PMD;
+				INFOPLIST_FILE = "FoodTraker_Melissa e Nanda/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "VIP-Appers.FoodTraker-Melissa-e-Nanda";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		672282BB23834F5800D92280 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H348LS5PMD;
+				INFOPLIST_FILE = "FoodTraker_Melissa e Nanda/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "VIP-Appers.FoodTraker-Melissa-e-Nanda";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		672282BD23834F5800D92280 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H348LS5PMD;
+				INFOPLIST_FILE = "FoodTraker_Melissa e NandaTests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "VIP-Appers.FoodTraker-Melissa-e-NandaTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FoodTraker_Melissa e Nanda.app/FoodTraker_Melissa e Nanda";
+			};
+			name = Debug;
+		};
+		672282BE23834F5800D92280 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H348LS5PMD;
+				INFOPLIST_FILE = "FoodTraker_Melissa e NandaTests/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "VIP-Appers.FoodTraker-Melissa-e-NandaTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FoodTraker_Melissa e Nanda.app/FoodTraker_Melissa e Nanda";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6722829723834F5600D92280 /* Build configuration list for PBXProject "FoodTraker_Melissa e Nanda" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				672282B723834F5800D92280 /* Debug */,
+				672282B823834F5800D92280 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		672282B923834F5800D92280 /* Build configuration list for PBXNativeTarget "FoodTraker_Melissa e Nanda" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				672282BA23834F5800D92280 /* Debug */,
+				672282BB23834F5800D92280 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		672282BC23834F5800D92280 /* Build configuration list for PBXNativeTarget "FoodTraker_Melissa e NandaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				672282BD23834F5800D92280 /* Debug */,
+				672282BE23834F5800D92280 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6722829423834F5600D92280 /* Project object */;
+}

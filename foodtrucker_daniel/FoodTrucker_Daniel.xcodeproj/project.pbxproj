@@ -1,0 +1,486 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		091C536A23889BC6008AE182 /* RatingControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091C536923889BC6008AE182 /* RatingControl.swift */; };
+		0947E629238DEB5C0041C501 /* Meal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0947E628238DEB5C0041C501 /* Meal.swift */; };
+		09F0C9EB238F2F4900AB87BD /* MealTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F0C9EA238F2F4900AB87BD /* MealTableViewCell.swift */; };
+		09F0C9ED238F3C2800AB87BD /* MealTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09F0C9EC238F3C2800AB87BD /* MealTableViewController.swift */; };
+		A7418FC52383570A00BE3539 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7418FC42383570A00BE3539 /* AppDelegate.swift */; };
+		A7418FC72383570A00BE3539 /* MealViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7418FC62383570A00BE3539 /* MealViewController.swift */; };
+		A7418FCA2383570A00BE3539 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A7418FC82383570A00BE3539 /* Main.storyboard */; };
+		A7418FCC2383570B00BE3539 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A7418FCB2383570B00BE3539 /* Assets.xcassets */; };
+		A7418FCF2383570B00BE3539 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A7418FCD2383570B00BE3539 /* LaunchScreen.storyboard */; };
+		A7418FDA2383570C00BE3539 /* FoodTrucker_DanielTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7418FD92383570C00BE3539 /* FoodTrucker_DanielTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A7418FD62383570B00BE3539 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A7418FB92383570A00BE3539 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A7418FC02383570A00BE3539;
+			remoteInfo = FoodTrucker_Daniel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		091C536923889BC6008AE182 /* RatingControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingControl.swift; sourceTree = "<group>"; };
+		0947E628238DEB5C0041C501 /* Meal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meal.swift; sourceTree = "<group>"; };
+		09F0C9EA238F2F4900AB87BD /* MealTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealTableViewCell.swift; sourceTree = "<group>"; };
+		09F0C9EC238F3C2800AB87BD /* MealTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealTableViewController.swift; sourceTree = "<group>"; };
+		A7418FC12383570A00BE3539 /* FoodTrucker_Daniel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FoodTrucker_Daniel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7418FC42383570A00BE3539 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A7418FC62383570A00BE3539 /* MealViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealViewController.swift; sourceTree = "<group>"; };
+		A7418FC92383570A00BE3539 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		A7418FCB2383570B00BE3539 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A7418FCE2383570B00BE3539 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A7418FD02383570B00BE3539 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A7418FD52383570B00BE3539 /* FoodTrucker_DanielTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FoodTrucker_DanielTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7418FD92383570C00BE3539 /* FoodTrucker_DanielTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodTrucker_DanielTests.swift; sourceTree = "<group>"; };
+		A7418FDB2383570C00BE3539 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A7418FBE2383570A00BE3539 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7418FD22383570B00BE3539 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A7418FB82383570A00BE3539 = {
+			isa = PBXGroup;
+			children = (
+				A7418FC32383570A00BE3539 /* FoodTrucker_Daniel */,
+				A7418FD82383570C00BE3539 /* FoodTrucker_DanielTests */,
+				A7418FC22383570A00BE3539 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A7418FC22383570A00BE3539 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A7418FC12383570A00BE3539 /* FoodTrucker_Daniel.app */,
+				A7418FD52383570B00BE3539 /* FoodTrucker_DanielTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A7418FC32383570A00BE3539 /* FoodTrucker_Daniel */ = {
+			isa = PBXGroup;
+			children = (
+				A7418FD02383570B00BE3539 /* Info.plist */,
+				A7418FC42383570A00BE3539 /* AppDelegate.swift */,
+				091C536923889BC6008AE182 /* RatingControl.swift */,
+				0947E628238DEB5C0041C501 /* Meal.swift */,
+				09F0C9EA238F2F4900AB87BD /* MealTableViewCell.swift */,
+				09F0C9EC238F3C2800AB87BD /* MealTableViewController.swift */,
+				A7418FC62383570A00BE3539 /* MealViewController.swift */,
+				A7418FCB2383570B00BE3539 /* Assets.xcassets */,
+				A7418FC82383570A00BE3539 /* Main.storyboard */,
+				A7418FCD2383570B00BE3539 /* LaunchScreen.storyboard */,
+			);
+			path = FoodTrucker_Daniel;
+			sourceTree = "<group>";
+		};
+		A7418FD82383570C00BE3539 /* FoodTrucker_DanielTests */ = {
+			isa = PBXGroup;
+			children = (
+				A7418FD92383570C00BE3539 /* FoodTrucker_DanielTests.swift */,
+				A7418FDB2383570C00BE3539 /* Info.plist */,
+			);
+			path = FoodTrucker_DanielTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A7418FC02383570A00BE3539 /* FoodTrucker_Daniel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7418FDE2383570C00BE3539 /* Build configuration list for PBXNativeTarget "FoodTrucker_Daniel" */;
+			buildPhases = (
+				A7418FBD2383570A00BE3539 /* Sources */,
+				A7418FBE2383570A00BE3539 /* Frameworks */,
+				A7418FBF2383570A00BE3539 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FoodTrucker_Daniel;
+			productName = FoodTrucker_Daniel;
+			productReference = A7418FC12383570A00BE3539 /* FoodTrucker_Daniel.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A7418FD42383570B00BE3539 /* FoodTrucker_DanielTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7418FE12383570C00BE3539 /* Build configuration list for PBXNativeTarget "FoodTrucker_DanielTests" */;
+			buildPhases = (
+				A7418FD12383570B00BE3539 /* Sources */,
+				A7418FD22383570B00BE3539 /* Frameworks */,
+				A7418FD32383570B00BE3539 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A7418FD72383570B00BE3539 /* PBXTargetDependency */,
+			);
+			name = FoodTrucker_DanielTests;
+			productName = FoodTrucker_DanielTests;
+			productReference = A7418FD52383570B00BE3539 /* FoodTrucker_DanielTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A7418FB92383570A00BE3539 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1010;
+				LastUpgradeCheck = 1010;
+				ORGANIZATIONNAME = Station_01;
+				TargetAttributes = {
+					A7418FC02383570A00BE3539 = {
+						CreatedOnToolsVersion = 10.1;
+					};
+					A7418FD42383570B00BE3539 = {
+						CreatedOnToolsVersion = 10.1;
+						TestTargetID = A7418FC02383570A00BE3539;
+					};
+				};
+			};
+			buildConfigurationList = A7418FBC2383570A00BE3539 /* Build configuration list for PBXProject "FoodTrucker_Daniel" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A7418FB82383570A00BE3539;
+			productRefGroup = A7418FC22383570A00BE3539 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A7418FC02383570A00BE3539 /* FoodTrucker_Daniel */,
+				A7418FD42383570B00BE3539 /* FoodTrucker_DanielTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A7418FBF2383570A00BE3539 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7418FCF2383570B00BE3539 /* LaunchScreen.storyboard in Resources */,
+				A7418FCC2383570B00BE3539 /* Assets.xcassets in Resources */,
+				A7418FCA2383570A00BE3539 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7418FD32383570B00BE3539 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A7418FBD2383570A00BE3539 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0947E629238DEB5C0041C501 /* Meal.swift in Sources */,
+				A7418FC72383570A00BE3539 /* MealViewController.swift in Sources */,
+				091C536A23889BC6008AE182 /* RatingControl.swift in Sources */,
+				A7418FC52383570A00BE3539 /* AppDelegate.swift in Sources */,
+				09F0C9ED238F3C2800AB87BD /* MealTableViewController.swift in Sources */,
+				09F0C9EB238F2F4900AB87BD /* MealTableViewCell.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7418FD12383570B00BE3539 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7418FDA2383570C00BE3539 /* FoodTrucker_DanielTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A7418FD72383570B00BE3539 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A7418FC02383570A00BE3539 /* FoodTrucker_Daniel */;
+			targetProxy = A7418FD62383570B00BE3539 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A7418FC82383570A00BE3539 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A7418FC92383570A00BE3539 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		A7418FCD2383570B00BE3539 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A7418FCE2383570B00BE3539 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		A7418FDC2383570C00BE3539 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A7418FDD2383570C00BE3539 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A7418FDF2383570C00BE3539 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H348LS5PMD;
+				INFOPLIST_FILE = FoodTrucker_Daniel/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "VIP-Appers.FoodTrucker-Daniel";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A7418FE02383570C00BE3539 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H348LS5PMD;
+				INFOPLIST_FILE = FoodTrucker_Daniel/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "VIP-Appers.FoodTrucker-Daniel";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A7418FE22383570C00BE3539 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H348LS5PMD;
+				INFOPLIST_FILE = FoodTrucker_DanielTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "VIP-Appers.FoodTrucker-DanielTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FoodTrucker_Daniel.app/FoodTrucker_Daniel";
+			};
+			name = Debug;
+		};
+		A7418FE32383570C00BE3539 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H348LS5PMD;
+				INFOPLIST_FILE = FoodTrucker_DanielTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "VIP-Appers.FoodTrucker-DanielTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FoodTrucker_Daniel.app/FoodTrucker_Daniel";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A7418FBC2383570A00BE3539 /* Build configuration list for PBXProject "FoodTrucker_Daniel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7418FDC2383570C00BE3539 /* Debug */,
+				A7418FDD2383570C00BE3539 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7418FDE2383570C00BE3539 /* Build configuration list for PBXNativeTarget "FoodTrucker_Daniel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7418FDF2383570C00BE3539 /* Debug */,
+				A7418FE02383570C00BE3539 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7418FE12383570C00BE3539 /* Build configuration list for PBXNativeTarget "FoodTrucker_DanielTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7418FE22383570C00BE3539 /* Debug */,
+				A7418FE32383570C00BE3539 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A7418FB92383570A00BE3539 /* Project object */;
+}

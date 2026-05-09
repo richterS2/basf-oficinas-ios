@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="15505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="sgO-gj-XcM">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="15510"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--New Meal-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="MealViewController" customModule="FoodTrucker_Daniel" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" alignment="center" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="3Dq-Sv-j3t">
+                                <rect key="frame" x="20" y="64" width="335" height="388"/>
+                                <subviews>
+                                    <textField opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Enter meal name" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="gxh-DQ-IbY">
+                                        <rect key="frame" x="0.0" y="0.0" width="335" height="34"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                        <textInputTraits key="textInputTraits" autocapitalizationType="words" returnKeyType="done" enablesReturnKeyAutomatically="YES"/>
+                                    </textField>
+                                    <imageView clipsSubviews="YES" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="defaultPhoto" translatesAutoresizingMaskIntoConstraints="NO" id="NUZ-VG-2KZ">
+                                        <rect key="frame" x="20.5" y="42" width="294" height="294"/>
+                                        <gestureRecognizers/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" secondItem="NUZ-VG-2KZ" secondAttribute="height" multiplier="1:1" id="Eow-cO-krV"/>
+                                        </constraints>
+                                        <connections>
+                                            <outletCollection property="gestureRecognizers" destination="jTA-a3-QS5" appends="YES" id="PVe-cP-1dg"/>
+                                        </connections>
+                                    </imageView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="57C-4J-4Xb" customClass="RatingControl" customModule="FoodTrucker_Daniel" customModuleProvider="target">
+                                        <rect key="frame" x="41.5" y="344" width="252" height="44"/>
+                                        <userDefinedRuntimeAttributes>
+                                            <userDefinedRuntimeAttribute type="number" keyPath="starCount">
+                                                <integer key="value" value="5"/>
+                                            </userDefinedRuntimeAttribute>
+                                            <userDefinedRuntimeAttribute type="size" keyPath="starSize">
+                                                <size key="value" width="44" height="44"/>
+                                            </userDefinedRuntimeAttribute>
+                                        </userDefinedRuntimeAttributes>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="57C-4J-4Xb" firstAttribute="leading" secondItem="3Dq-Sv-j3t" secondAttribute="leading" constant="41.5" id="0AP-ZX-Ao9"/>
+                                    <constraint firstItem="NUZ-VG-2KZ" firstAttribute="centerX" secondItem="3Dq-Sv-j3t" secondAttribute="centerX" id="HTA-fV-ffd"/>
+                                    <constraint firstAttribute="trailing" secondItem="gxh-DQ-IbY" secondAttribute="trailing" id="Ky6-xt-Urp"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="3Dq-Sv-j3t" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="20" id="LjI-3I-06f"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="3Dq-Sv-j3t" secondAttribute="trailing" constant="20" id="lvS-7L-WKh"/>
+                            <constraint firstItem="3Dq-Sv-j3t" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="20" id="tqt-Oc-3pU"/>
+                        </constraints>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                    </view>
+                    <navigationItem key="navigationItem" title="New Meal" id="dCc-ER-C7p">
+                        <barButtonItem key="leftBarButtonItem" title="Cancel" id="gLL-5P-QAU">
+                            <connections>
+                                <action selector="cancel:" destination="BYZ-38-t0r" id="qLB-BX-snR"/>
+                            </connections>
+                        </barButtonItem>
+                        <barButtonItem key="rightBarButtonItem" title="Save" id="gpF-QI-0D2">
+                            <connections>
+                                <segue destination="78e-7V-boz" kind="unwind" unwindAction="unwindToMealListWithSender:" id="yCU-AI-Ffb"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="nameTextField" destination="gxh-DQ-IbY" id="J0o-mX-iCg"/>
+                        <outlet property="photoImageView" destination="NUZ-VG-2KZ" id="PIU-3H-IcQ"/>
+                        <outlet property="ratingControl" destination="57C-4J-4Xb" id="7E5-XK-HEO"/>
+                        <outlet property="saveButton" destination="gpF-QI-0D2" id="2Gb-Zi-Xho"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <exit id="78e-7V-boz" userLabel="Exit" sceneMemberID="exit"/>
+                <tapGestureRecognizer id="jTA-a3-QS5">
+                    <connections>
+                        <action selector="selectImageFromPhotoLibrary:" destination="BYZ-38-t0r" id="laE-7K-nS7"/>
+                    </connections>
+                </tapGestureRecognizer>
+            </objects>
+            <point key="canvasLocation" x="1182" y="108"/>
+        </scene>
+        <!--Your Meals-->
+        <scene sceneID="o0P-HJ-fMc">
+            <objects>
+                <tableViewController id="zdR-pt-pNe" customClass="MealTableViewController" customModule="FoodTrucker_Daniel" customModuleProvider="target" sceneMemberID="viewController">
+                    <tableView key="view" clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" dataMode="prototypes" style="plain" separatorStyle="default" rowHeight="90" sectionHeaderHeight="28" sectionFooterHeight="28" id="6rf-mu-LFm">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <prototypes>
+                            <tableViewCell opaque="NO" clipsSubviews="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" reuseIdentifier="MealTableViewCell" rowHeight="90" id="aMB-ip-pE6" customClass="MealTableViewCell" customModule="FoodTrucker_Daniel">
+                                <rect key="frame" x="0.0" y="28" width="375" height="90"/>
+                                <autoresizingMask key="autoresizingMask"/>
+                                <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="aMB-ip-pE6" id="MHT-k7-dxu">
+                                    <rect key="frame" x="0.0" y="0.0" width="375" height="90"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" preservesSuperviewLayoutMargins="YES" image="defaultPhoto" translatesAutoresizingMaskIntoConstraints="NO" id="8B3-Q1-jw6">
+                                            <rect key="frame" x="0.0" y="0.0" width="90" height="90"/>
+                                        </imageView>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oYV-bA-Yk5">
+                                            <rect key="frame" x="95" y="11" width="264" height="21"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="264" id="pUQ-9s-W6y"/>
+                                            </constraints>
+                                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                        <stackView opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="4Ka-W8-RVt" customClass="RatingControl" customModule="FoodTrucker_Daniel" customModuleProvider="target">
+                                            <rect key="frame" x="95" y="40" width="252" height="44"/>
+                                        </stackView>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstItem="oYV-bA-Yk5" firstAttribute="leading" secondItem="4Ka-W8-RVt" secondAttribute="leading" id="Aoc-sT-8YT"/>
+                                        <constraint firstItem="oYV-bA-Yk5" firstAttribute="top" secondItem="MHT-k7-dxu" secondAttribute="topMargin" id="CtJ-gY-GpM"/>
+                                        <constraint firstAttribute="trailingMargin" secondItem="4Ka-W8-RVt" secondAttribute="trailing" constant="12" id="FuC-0w-lpa"/>
+                                        <constraint firstItem="8B3-Q1-jw6" firstAttribute="centerY" secondItem="MHT-k7-dxu" secondAttribute="centerY" id="O3g-JI-ROV"/>
+                                        <constraint firstItem="oYV-bA-Yk5" firstAttribute="leading" secondItem="8B3-Q1-jw6" secondAttribute="trailing" constant="5" id="Ofw-f4-Qea"/>
+                                        <constraint firstItem="oYV-bA-Yk5" firstAttribute="trailing" secondItem="MHT-k7-dxu" secondAttribute="trailingMargin" id="Qgh-P0-7nh"/>
+                                        <constraint firstItem="8B3-Q1-jw6" firstAttribute="leading" secondItem="MHT-k7-dxu" secondAttribute="leadingMargin" constant="-16" id="Yll-eG-EVP"/>
+                                        <constraint firstAttribute="bottomMargin" secondItem="4Ka-W8-RVt" secondAttribute="bottom" constant="-5" id="aBA-sg-SW5"/>
+                                        <constraint firstItem="4Ka-W8-RVt" firstAttribute="top" secondItem="oYV-bA-Yk5" secondAttribute="bottom" constant="8" id="aEN-mx-J5g"/>
+                                        <constraint firstItem="8B3-Q1-jw6" firstAttribute="top" secondItem="MHT-k7-dxu" secondAttribute="topMargin" constant="-11" id="sFD-3V-f5I"/>
+                                    </constraints>
+                                </tableViewCellContentView>
+                                <connections>
+                                    <outlet property="nameLabel" destination="oYV-bA-Yk5" id="kbi-iv-xf2"/>
+                                    <outlet property="photoImageView" destination="8B3-Q1-jw6" id="uAe-zG-MeP"/>
+                                    <outlet property="ratingControl" destination="4Ka-W8-RVt" id="0pI-zC-cHJ"/>
+                                    <segue destination="BYZ-38-t0r" kind="show" identifier="ShowDetail" id="LNr-lW-CZe"/>
+                                </connections>
+                            </tableViewCell>
+                        </prototypes>
+                        <sections/>
+                        <connections>
+                            <outlet property="dataSource" destination="zdR-pt-pNe" id="uXc-Kx-HN5"/>
+                            <outlet property="delegate" destination="zdR-pt-pNe" id="z6e-K5-Gn9"/>
+                        </connections>
+                    </tableView>
+                    <navigationItem key="navigationItem" title="Your Meals" id="QmR-oo-9Tv">
+                        <barButtonItem key="rightBarButtonItem" systemItem="add" id="lmJ-7p-J6S">
+                            <connections>
+                                <segue destination="BYZ-38-t0r" kind="show" identifier="AddItem" id="kkh-lg-ukg"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                </tableViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Hyv-nX-c6e" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="260" y="108.39580209895054"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="QKT-r7-HFs">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="sgO-gj-XcM" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="yNm-vb-Kfv">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="zdR-pt-pNe" kind="relationship" relationship="rootViewController" id="ApN-eL-9WQ"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="xPK-ON-Q8v" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-679.20000000000005" y="108.39580209895054"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="defaultPhoto" width="292" height="294"/>
+    </resources>
+    <inferredMetricsTieBreakers>
+        <segue reference="kkh-lg-ukg"/>
+    </inferredMetricsTieBreakers>
+</document>
